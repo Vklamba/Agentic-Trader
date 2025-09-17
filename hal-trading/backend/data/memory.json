@@ -1,0 +1,909 @@
+{
+  "history": {
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": [
+      {
+        "role": "user",
+        "content": "buy 1 HP at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- Ensure you have sufficient funds in your account to cover the purchase of 1 share of HP.\n- Verify the current market conditions and any recent news related to HP that may impact its price.\n- Consider setting a stop-loss (SL) or take-profit (TP) order to manage risk, even if not specified.\n- Review your overall investment strategy to ensure this purchase aligns with your goals.\n- Monitor the stock after purchase for any significant price movements or news updates."
+      },
+      {
+        "role": "user",
+        "content": "price of HP"
+      },
+      {
+        "role": "assistant",
+        "content": "HP LTP N/A | Best bid ₹99.95 | Best ask ₹100.05"
+      },
+      {
+        "role": "user",
+        "content": "buy at 100"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "buy at 100"
+      },
+      {
+        "role": "assistant",
+        "content": "Missing: quantity.\nLTP (AT): N/A. Tick size: ₹0.05.\n- Quantity?\n- Order type: Market or Limit?\n- If Limit, please provide a price.\n- Intraday (square-off today) or Delivery?\n- Add a Stop-Loss? If yes, what price?\n- Add a Target/Take-Profit? If yes, what price?"
+      },
+      {
+        "role": "user",
+        "content": "Market "
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "Market "
+      },
+      {
+        "role": "assistant",
+        "content": "Missing: action (buy/sell), quantity.\nLTP (MARKET): N/A. Tick size: ₹0.05.\n- Quantity?\n- Order type: Market or Limit?\n- If Limit, please provide a price.\n- Intraday (square-off today) or Delivery?\n- Add a Stop-Loss? If yes, what price?\n- Add a Target/Take-Profit? If yes, what price?"
+      },
+      {
+        "role": "user",
+        "content": "price of AAPL"
+      },
+      {
+        "role": "assistant",
+        "content": "AAPL LTP ₹237.66 | Best bid ₹237.60 | Best ask ₹237.70"
+      },
+      {
+        "role": "user",
+        "content": "buy at 238"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "buy at 238"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buy 1 share of the specified ticker at market price.\n- **Quantity**: 1 share.\n- **Order Type**: Market order, which executes at the current market price.\n- **Price**: $238.00.\n- **Stop Loss (SL)**: None specified; consider setting one to manage risk.\n- **Take Profit (TP)**: None specified; determine a target price for potential gains."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 1"
+      },
+      {
+        "role": "assistant",
+        "content": "Trade failed: asset BUY is not active"
+      },
+      {
+        "role": "user",
+        "content": "why order failed"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "why order failed"
+      },
+      {
+        "role": "assistant",
+        "content": "Which stock symbol should I use (e.g., TATAMOTORS, AAPL)?"
+      },
+      {
+        "role": "user",
+        "content": "AAPL"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "AAPL"
+      },
+      {
+        "role": "assistant",
+        "content": "Do you want to buy or sell?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Do you want to buy or sell?"
+      },
+      {
+        "role": "user",
+        "content": "buy"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "buy"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buy\n- **Ticker**: 1\n- **Quantity**: 1\n- **Order Type**: Market\n- **Intraday**: No (Position will be held overnight)\n- **Risk Management**: No stop-loss or take-profit set; consider adding these for protection."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 1"
+      },
+      {
+        "role": "assistant",
+        "content": "Trade failed: asset \"1\" not found"
+      },
+      {
+        "role": "user",
+        "content": "buy 1 1"
+      },
+      {
+        "role": "assistant",
+        "content": "Trade failed: asset \"1\" not found"
+      },
+      {
+        "role": "user",
+        "content": "buy 1 hp at 99"
+      },
+      {
+        "role": "assistant",
+        "content": "Got it. I can prepare a trade preview next."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 hp at 99"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Ticker**: HP\n- **Action**: Buy 1 share\n- **Order Type**: Limit\n- **Limit Price**: $99.00\n- **LTP**: Not available\n- **Stop Loss/Take Profit**: None specified, consider setting for risk management."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 HP at 99"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 HP @ 99.0"
+      }
+    ],
+    "user_0425e7a959fa": [],
+    "user_70b3ffde7533": [],
+    "user_0eb22a0a9acf": [],
+    "user_ce7d63095374": [],
+    "user_487b260e3e7d": [
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of AAPL at market price.\n- **Current LTP**: $239.71.\n- **Stop Loss (SL)**: Not specified; consider setting one to manage risk.\n- **Take Profit (TP)**: Not specified; determine a target to secure gains.\n- **Intraday Trading**: Not indicated; monitor for price fluctuations if holding short-term."
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 239.71"
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Ticker**: AAPL (Apple Inc.)\n- **Action**: Buy 1 share at market price.\n- **Current Price**: $239.45 (Last Traded Price).\n- **Stop Loss**: None specified; consider setting one to manage risk.\n- **Take Profit**: None specified; define a target to secure gains.\n- **Intraday Trading**: No specific intraday strategy mentioned; monitor closely if trading within the day."
+      },
+      {
+        "role": "user",
+        "content": "buy MSFT at 510"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "2"
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Current Price**: The last traded price (LTP) of MSFT is $508.14, below your limit price of $510.\n- **Limit Order**: Your order will only execute if the price reaches $510 or higher.\n- **Market Conditions**: Monitor market trends and news that may affect MSFT's price before placing the order.\n- **No Stop Loss/Take Profit**: Consider setting a stop loss or take profit to manage risk effectively.\n- **Quantity**: You are looking to buy 2 shares; ensure this aligns with your overall trading strategy and risk tolerance."
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 239.52"
+      },
+      {
+        "role": "user",
+        "content": "2"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 2 AAPL @ 239.52"
+      },
+      {
+        "role": "user",
+        "content": "buy at 509 then"
+      },
+      {
+        "role": "assistant",
+        "content": "Limit deviates 112.5% from market. Edit price or confirm explicitly."
+      },
+      {
+        "role": "user",
+        "content": "buy at 509 then"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 2 AAPL @ 509"
+      },
+      {
+        "role": "user",
+        "content": "buy at 509 then"
+      },
+      {
+        "role": "assistant",
+        "content": "Trade failed: qty must be > 0"
+      },
+      {
+        "role": "user",
+        "content": "buy a MSFT at 509"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Current Price**: The last traded price (LTP) of MSFT is $508.22, slightly below your buy price of $509.\n- **Market Order**: A market order will execute at the best available price, which may be lower than your specified price.\n- **No Stop Loss or Take Profit**: Without a stop loss, you risk unlimited losses; consider setting one to manage risk.\n- **Intraday Considerations**: If this is an intraday trade, monitor the stock closely for volatility.\n- **Market Conditions**: Check overall market conditions and news that may impact MSFT's price before proceeding."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 MSFT at 508"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Current Price**: The limit price of $508 is slightly below the last traded price (LTP) of $508.22.\n- **Order Type**: This is a limit order, meaning it will only execute at $508 or lower.\n- **Quantity**: You are looking to buy 1 share of MSFT.\n- **Stop Loss/Take Profit**: No stop loss or take profit levels are set, which increases risk.\n- **Market Conditions**: Monitor market conditions as prices can fluctuate quickly; ensure the limit order is still valid.\n- **Execution Risk**: There is a risk that the order may not be executed if the price does not reach $508."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 MSFT at 506"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Current Price**: The last traded price (LTP) of MSFT is 508.22, which is above your limit price of 506.\n- **Limit Order**: Your buy order at 506 may not execute unless the price drops to that level.\n- **Market Conditions**: Monitor market trends and news that could affect MSFT's price.\n- **Stop Loss**: Consider setting a stop loss to manage potential losses, as none is currently specified.\n- **Target Price**: Define a target price for potential profit-taking, as none is currently set."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of AAPL at market price.\n- **Current Price**: $239.43 (Last Traded Price).\n- **Stop Loss (SL)**: None specified; consider setting one to manage risk.\n- **Take Profit (TP)**: None specified; define a target to secure profits.\n- **Intraday**: No specific intraday strategy mentioned; monitor market conditions.\n- **Recommendation**: Ensure you are comfortable with potential volatility and have a plan for exit strategies."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 239.42"
+      },
+      {
+        "role": "user",
+        "content": "buy 1 AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 239.56"
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of Apple Inc. (AAPL) at market price.\n- **Current Price**: Last traded price (LTP) is $239.51.\n- **Stop Loss (SL)**: No stop loss set; consider implementing one to manage risk.\n- **Take Profit (TP)**: No take profit target set; define a target to secure gains.\n- **Intraday**: No specific intraday strategy mentioned; monitor market conditions closely."
+      },
+      {
+        "role": "user",
+        "content": "buy AAPL at market"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 239.58"
+      }
+    ],
+    "user_3980b56382ed": [
+      {
+        "role": "user",
+        "content": "buy MSFT at market"
+      },
+      {
+        "role": "assistant",
+        "content": "How many shares?"
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buy 1 share of Microsoft (MSFT) at market price.\n- **Current Price**: $508.65 (Last Traded Price).\n- **Stop Loss**: None specified; consider setting one to manage risk.\n- **Take Profit**: None specified; define a target to secure gains.\n- **Intraday Trading**: Not specified; monitor for potential volatility.\n- **Recommendation**: Ensure you have a risk management strategy in place before proceeding."
+      },
+      {
+        "role": "user",
+        "content": "1"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 MSFT @ 508.41"
+      },
+      {
+        "role": "user",
+        "content": "price of AAPL"
+      },
+      {
+        "role": "assistant",
+        "content": "AAPL LTP ₹238.77 | Best bid ₹239.38 | Best ask ₹239.40"
+      },
+      {
+        "role": "user",
+        "content": "buy 1 stock at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of AAPL at market price.\n- **Current Price**: $238.80 (Last Traded Price).\n- **Stop Loss**: None specified; consider setting one to manage risk.\n- **Take Profit**: None specified; define a target to secure gains.\n- **Intraday Trading**: No specific intraday strategy mentioned; monitor closely if holding for the day."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 stock at market"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 AAPL @ 238.8"
+      },
+      {
+        "role": "user",
+        "content": "price of MSFT"
+      },
+      {
+        "role": "assistant",
+        "content": "MSFT LTP ₹507.07 | Best bid ₹511.49 | Best ask ₹511.51"
+      },
+      {
+        "role": "user",
+        "content": "price of MSFT"
+      },
+      {
+        "role": "assistant",
+        "content": "MSFT LTP ₹507.20 | Best bid ₹511.49 | Best ask ₹511.51"
+      },
+      {
+        "role": "user",
+        "content": "buy 1 at market price"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buy 1 share of Microsoft (MSFT) at market price.\n- **Current LTP**: $507.51.\n- **Stop Loss (SL)**: Not specified; consider setting one to manage risk.\n- **Take Profit (TP)**: Not specified; define a target to secure gains.\n- **Intraday Trading**: Not indicated; be aware of potential volatility.\n- **Recommendation**: Monitor the stock closely post-purchase for price movements."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 msft at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of Microsoft (MSFT) at market price.\n- **Current Price**: $508.66 (Last Traded Price).\n- **Stop Loss (SL)**: None specified; consider setting one to manage risk.\n- **Take Profit (TP)**: None specified; define a target to secure profits.\n- **Intraday Trading**: Not specified; ensure you monitor the position if trading intraday. \n- **Market Conditions**: Review current market trends and news that may impact MSFT before proceeding."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 msft at market"
+      },
+      {
+        "role": "assistant",
+        "content": "- **Action**: Buying 1 share of Microsoft (MSFT) at market price.\n- **Current Price**: $508.66 (Last Traded Price).\n- **Stop Loss**: None specified; consider setting one to manage risk.\n- **Take Profit**: None specified; define a target to secure gains.\n- **Intraday Trading**: No specific intraday strategy mentioned; monitor market conditions.\n- **Recommendation**: Ensure you have a risk management plan in place before executing the trade."
+      },
+      {
+        "role": "user",
+        "content": "buy 1 msft at market"
+      },
+      {
+        "role": "assistant",
+        "content": "Executed buy 1 MSFT @ 508.92"
+      },
+      {
+        "role": "user",
+        "content": "asca"
+      },
+      {
+        "role": "user",
+        "content": "ascd"
+      }
+    ]
+  },
+  "trades": {
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": [
+      {
+        "action": "buy",
+        "ticker": "MSI",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 482.43,
+        "stop_loss": null,
+        "target": null,
+        "intraday": false,
+        "alpaca_order": "37faa613-bab7-4578-88ac-bd506c854e68"
+      },
+      {
+        "action": "buy",
+        "ticker": "MSI",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 485.0,
+        "stop_loss": null,
+        "target": null,
+        "intraday": false,
+        "alpaca_order": "b1551820-330a-47e9-a403-d0ac3c70a2f7"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 237.42,
+        "stop_loss": null,
+        "target": null,
+        "intraday": false,
+        "alpaca_order": "6bf88fa7-3d3d-4062-83ab-99709af324fa"
+      },
+      {
+        "action": "buy",
+        "ticker": "HP",
+        "quantity": 1,
+        "order_type": "limit",
+        "price_requested": 99.0,
+        "filled_price": 99.0,
+        "stop_loss": null,
+        "target": null,
+        "intraday": false,
+        "alpaca_order": "4605838b-4231-47de-b353-67baa1cfc6a8"
+      }
+    ],
+    "user_0425e7a959fa": [],
+    "user_70b3ffde7533": [],
+    "user_0eb22a0a9acf": [],
+    "user_ce7d63095374": [],
+    "user_487b260e3e7d": [
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.71,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "d76999bf-f6ae-4f56-bccd-9a212b8e3d7a"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.52,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "f156c5c9-2201-4bb1-b0ef-2abd10758859"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 2,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.52,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "653478f6-9bed-4420-ad7c-18826878a1b3"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 2,
+        "order_type": "limit",
+        "price_requested": 509,
+        "filled_price": 509,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "1f082889-35fd-4c1c-b680-05c65cd374ef"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.42,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "c0097b7a-e157-4111-8acc-dd94a2457aa7"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.56,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "821b0827-1e8d-4ed5-bbdf-c1cb4f322d8c"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 239.58,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "76b62d32-8d61-4cc5-b0e0-a5394ef2f65d"
+      }
+    ],
+    "user_3980b56382ed": [
+      {
+        "action": "buy",
+        "ticker": "MSFT",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 508.41,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "9e8f8e74-68ec-4f86-acf1-f42ed374f081"
+      },
+      {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 238.8,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "dd2041d4-3d23-47af-860b-c7a6a305b251"
+      },
+      {
+        "action": "buy",
+        "ticker": "MSFT",
+        "quantity": 1,
+        "order_type": "market",
+        "price_requested": null,
+        "filled_price": 508.92,
+        "stop_loss": null,
+        "target": null,
+        "intraday": null,
+        "alpaca_order": "948e13bc-0f36-49b8-8afe-278cc1c523c9"
+      }
+    ]
+  },
+  "portfolio": {
+    "me": {},
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": {
+      "AAPL": {
+        "qty": 1,
+        "avg_cost": 237.42
+      },
+      "MSI": {
+        "qty": 2,
+        "avg_cost": 483.715
+      },
+      "HP": {
+        "qty": 1,
+        "avg_cost": 99.0
+      }
+    },
+    "user_0425e7a959fa": {},
+    "user_70b3ffde7533": {},
+    "user_0eb22a0a9acf": {},
+    "user_ce7d63095374": {},
+    "user_487b260e3e7d": {
+      "AAPL": {
+        "qty": 9,
+        "avg_cost": 299.4255
+      }
+    },
+    "user_3980b56382ed": {
+      "MSFT": {
+        "qty": 2,
+        "avg_cost": 508.665
+      },
+      "AAPL": {
+        "qty": 1,
+        "avg_cost": 238.8
+      }
+    }
+  },
+  "cash": {
+    "me": 250000.0,
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": 98696.14,
+    "user_0425e7a959fa": 250000.0,
+    "user_70b3ffde7533": 250000.0,
+    "user_0eb22a0a9acf": 250000.0,
+    "user_ce7d63095374": 250000.0,
+    "user_487b260e3e7d": 247305.17,
+    "user_3980b56382ed": 248743.87
+  },
+  "watchlists": {
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": {
+      "2971d3f4": {
+        "id": "2971d3f4",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_0425e7a959fa": {
+      "54749878": {
+        "id": "54749878",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_70b3ffde7533": {
+      "9cd010a4": {
+        "id": "9cd010a4",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_0eb22a0a9acf": {
+      "062a9206": {
+        "id": "062a9206",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_ce7d63095374": {
+      "71190282": {
+        "id": "71190282",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_487b260e3e7d": {
+      "1e7452fd": {
+        "id": "1e7452fd",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    },
+    "user_3980b56382ed": {
+      "8b22d093": {
+        "id": "8b22d093",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "e5536375": {
+        "id": "e5536375",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": "27d2ebd7-5edb-4339-aad9-4ddb8fd206a2"
+      },
+      "03ab74bb": {
+        "id": "03ab74bb",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "05694525": {
+        "id": "05694525",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "58783976": {
+        "id": "58783976",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "436b64bf": {
+        "id": "436b64bf",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "042c6df3": {
+        "id": "042c6df3",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "53e14ac9": {
+        "id": "53e14ac9",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "0131adda": {
+        "id": "0131adda",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "98f7dc3f": {
+        "id": "98f7dc3f",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "886fc520": {
+        "id": "886fc520",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "11a3d283": {
+        "id": "11a3d283",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      },
+      "f6174369": {
+        "id": "f6174369",
+        "name": "Main",
+        "symbols": [],
+        "alpaca_id": null
+      }
+    }
+  },
+  "seeded": {
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": true,
+    "user_0425e7a959fa": true,
+    "user_70b3ffde7533": true,
+    "user_0eb22a0a9acf": true,
+    "user_ce7d63095374": true,
+    "user_487b260e3e7d": true,
+    "user_3980b56382ed": true
+  },
+  "bindings": {
+    "alpaca:63669ff6-1d72-4b79-8808-f9914def803b": "63669ff6-1d72-4b79-8808-f9914def803b"
+  },
+  "context": {
+    "user_0425e7a959fa": {
+      "last_intent": null,
+      "last_symbol": null,
+      "last_trade": null
+    },
+    "user_70b3ffde7533": {
+      "last_intent": null,
+      "last_symbol": null,
+      "last_trade": null
+    },
+    "user_0eb22a0a9acf": {
+      "last_intent": null,
+      "last_symbol": null,
+      "last_trade": null
+    },
+    "user_ce7d63095374": {
+      "last_intent": null,
+      "last_symbol": null,
+      "last_trade": null
+    },
+    "user_487b260e3e7d": {
+      "last_intent": "trade",
+      "last_symbol": "AAPL",
+      "last_trade": {
+        "action": "buy",
+        "ticker": "AAPL",
+        "quantity": 1,
+        "order_type": "market",
+        "intent": "trade"
+      }
+    },
+    "user_3980b56382ed": {
+      "last_intent": null,
+      "last_symbol": null,
+      "last_trade": null
+    }
+  }
+}
